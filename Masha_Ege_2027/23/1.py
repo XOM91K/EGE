@@ -1,19 +1,10 @@
-import functools
-l = [[float(d) for d in x.split()] for x in open('1.txt')]
-sl = {}
-for x in l:
-    if x[0] not in sl:
-        sl[x[0]] = []
-    sl[x[0]].append([x[1], x[2]])
-@functools.lru_cache(50000)
+# +1 +2
+# 1 к 11
 def f(x, y):
-    if x == y:
+    if x > y:
         return 0
-    if x not in sl:
-        return float('inf')
-    dists = []
-    for z in sl[x]:
-        dists.append(z[1] + f(z[0], y))
-    print(dists)
-    return min(dists)
-print(f(1, 100))
+    if x == y:
+        return 1
+    if x < y:
+        return f(x + 1, y) + f(x + 2, y)
+print(f(1, 6))
