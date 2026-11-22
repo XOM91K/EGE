@@ -1,0 +1,449 @@
+No.     Time           Source                Destination           Protocol Length Info
+      5 0.800000       192.168.1.52          192.168.1.1           DNS      70     Standard query 0x1c81 A mojang.com
+
+Frame 5: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits)
+Ethernet II, Src: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.52, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 2663, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+      6 0.808488       192.168.1.1           192.168.1.52          DNS      96     Standard query response 0x1c81 A mojang.com A 104.24.125.58
+
+Frame 6: Packet, 96 bytes on wire (768 bits), 96 bytes captured (768 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.52
+User Datagram Protocol, Src Port: 53, Dst Port: 2663
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+      7 1.061497       192.168.1.52          192.168.1.1           DNS      73     Standard query 0xe466 A minecraft.net
+
+Frame 7: Packet, 73 bytes on wire (584 bits), 73 bytes captured (584 bits)
+Ethernet II, Src: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.52, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 36765, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+      8 1.067242       192.168.1.1           192.168.1.52          DNS      102    Standard query response 0xe466 A minecraft.net A 104.18.216.9
+
+Frame 8: Packet, 102 bytes on wire (816 bits), 102 bytes captured (816 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.52
+User Datagram Protocol, Src Port: 53, Dst Port: 36765
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+      9 1.392680       192.168.1.52          192.168.1.1           DNS      74     Standard query 0x9a1e A api.mojang.com
+
+Frame 9: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits)
+Ethernet II, Src: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.52, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 2763, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     10 1.408910       192.168.1.1           192.168.1.52          DNS      104    Standard query response 0x9a1e A api.mojang.com A 104.22.214.57
+
+Frame 10: Packet, 104 bytes on wire (832 bits), 104 bytes captured (832 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.52
+User Datagram Protocol, Src Port: 53, Dst Port: 2763
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     11 1.759594       192.168.1.10          192.168.1.1           DNS      84     Standard query 0xde8b A sessionserver.mojang.com
+
+Frame 11: Packet, 84 bytes on wire (672 bits), 84 bytes captured (672 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 1449, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     12 1.771541       192.168.1.1           192.168.1.10          DNS      124    Standard query response 0xde8b A sessionserver.mojang.com A 104.21.216.88
+
+Frame 12: Packet, 124 bytes on wire (992 bits), 124 bytes captured (992 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 1449
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     31 3.679749       192.168.1.51          192.168.1.1           DNS      82     Standard query 0x35a3 A textures.minecraft.net
+
+Frame 31: Packet, 82 bytes on wire (656 bits), 82 bytes captured (656 bits)
+Ethernet II, Src: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.51, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 44944, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     32 3.700624       192.168.1.1           192.168.1.51          DNS      120    Standard query response 0x35a3 A textures.minecraft.net A 104.24.36.156
+
+Frame 32: Packet, 120 bytes on wire (960 bits), 120 bytes captured (960 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.51
+User Datagram Protocol, Src Port: 53, Dst Port: 44944
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     53 5.935845       192.168.1.10          192.168.1.1           DNS      82     Standard query 0xbf3d A textures.minecraft.net
+
+Frame 53: Packet, 82 bytes on wire (656 bits), 82 bytes captured (656 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 39335, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     54 5.946328       192.168.1.1           192.168.1.10          DNS      120    Standard query response 0xbf3d A textures.minecraft.net A 104.29.204.93
+
+Frame 54: Packet, 120 bytes on wire (960 bits), 120 bytes captured (960 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 39335
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     55 6.535106       192.168.1.52          192.168.1.1           DNS      84     Standard query 0x8271 A sessionserver.mojang.com
+
+Frame 55: Packet, 84 bytes on wire (672 bits), 84 bytes captured (672 bits)
+Ethernet II, Src: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.52, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 33367, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     56 6.542848       192.168.1.1           192.168.1.52          DNS      124    Standard query response 0x8271 A sessionserver.mojang.com A 104.18.24.221
+
+Frame 56: Packet, 124 bytes on wire (992 bits), 124 bytes captured (992 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.52
+User Datagram Protocol, Src Port: 53, Dst Port: 33367
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     57 7.348830       192.168.1.10          192.168.1.1           DNS      80     Standard query 0xcac6 A mc-textures.evil.net
+
+Frame 57: Packet, 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 45620, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     58 7.364383       192.168.1.1           192.168.1.10          DNS      116    Standard query response 0xcac6 A mc-textures.evil.net A 10.13.37.200
+
+Frame 58: Packet, 116 bytes on wire (928 bits), 116 bytes captured (928 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 45620
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     59 8.412357       192.168.1.51          192.168.1.1           DNS      70     Standard query 0x988d A mojang.com
+
+Frame 59: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits)
+Ethernet II, Src: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.51, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 31698, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     60 8.435375       192.168.1.1           192.168.1.51          DNS      96     Standard query response 0x988d A mojang.com A 104.24.5.175
+
+Frame 60: Packet, 96 bytes on wire (768 bits), 96 bytes captured (768 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.51
+User Datagram Protocol, Src Port: 53, Dst Port: 31698
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     61 8.916870       192.168.1.10          192.168.1.1           DNS      80     Standard query 0x8977 A mc-textures.evil.net
+
+Frame 61: Packet, 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 50233, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     62 8.928541       192.168.1.1           192.168.1.10          DNS      116    Standard query response 0x8977 A mc-textures.evil.net A 10.13.37.200
+
+Frame 62: Packet, 116 bytes on wire (928 bits), 116 bytes captured (928 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 50233
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     65 10.237351      192.168.1.10          192.168.1.1           DNS      90     Standard query 0x7428 A 7031.data.mc-textures.evil.net
+
+Frame 65: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 1236, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     66 10.285504      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0x7428 A 7031.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 66: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 1236
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     67 11.613204      192.168.1.52          192.168.1.1           DNS      73     Standard query 0x81f8 A minecraft.net
+
+Frame 67: Packet, 73 bytes on wire (584 bits), 73 bytes captured (584 bits)
+Ethernet II, Src: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.52, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 60833, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     68 11.634178      192.168.1.1           192.168.1.52          DNS      102    Standard query response 0x81f8 A minecraft.net A 104.19.152.216
+
+Frame 68: Packet, 102 bytes on wire (816 bits), 102 bytes captured (816 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.52
+User Datagram Protocol, Src Port: 53, Dst Port: 60833
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     69 12.217689      192.168.1.10          192.168.1.1           DNS      90     Standard query 0x2721 A 6e33.data.mc-textures.evil.net
+
+Frame 69: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 25528, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     70 12.258189      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0x2721 A 6e33.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 70: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 25528
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     71 13.257068      192.168.1.10          192.168.1.1           DNS      90     Standard query 0x87c6 A 6372.data.mc-textures.evil.net
+
+Frame 71: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 61218, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     72 13.267091      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0x87c6 A 6372.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 72: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 61218
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     73 14.081224      192.168.1.51          192.168.1.1           DNS      74     Standard query 0x3d4d A api.mojang.com
+
+Frame 73: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits)
+Ethernet II, Src: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.51, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 4820, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     74 14.104522      192.168.1.1           192.168.1.51          DNS      104    Standard query response 0x3d4d A api.mojang.com A 104.23.40.22
+
+Frame 74: Packet, 104 bytes on wire (832 bits), 104 bytes captured (832 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.51
+User Datagram Protocol, Src Port: 53, Dst Port: 4820
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     75 14.789236      192.168.1.10          192.168.1.1           DNS      90     Standard query 0xfa5e A 3466.data.mc-textures.evil.net
+
+Frame 75: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 50870, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     76 14.820544      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0xfa5e A 3466.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 76: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 50870
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     77 15.414996      192.168.1.10          192.168.1.1           DNS      90     Standard query 0xf265 A 745f.data.mc-textures.evil.net
+
+Frame 77: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 37055, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     78 15.431602      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0xf265 A 745f.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 78: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 37055
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     79 16.442670      192.168.1.10          192.168.1.1           DNS      90     Standard query 0xf6e1 A 6c33.data.mc-textures.evil.net
+
+Frame 79: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 14904, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     80 16.489827      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0xf6e1 A 6c33.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 80: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 14904
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     81 17.697935      192.168.1.10          192.168.1.1           DNS      90     Standard query 0xb684 A 346b.data.mc-textures.evil.net
+
+Frame 81: Packet, 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 21452, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     82 17.723895      192.168.1.1           192.168.1.10          DNS      136    Standard query response 0xb684 A 346b.data.mc-textures.evil.net A 10.13.37.200
+
+Frame 82: Packet, 136 bytes on wire (1088 bits), 136 bytes captured (1088 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 21452
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     83 18.869622      192.168.1.50          192.168.1.1           DNS      74     Standard query 0x5f99 A api.mojang.com
+
+Frame 83: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits)
+Ethernet II, Src: 02:42:c0:a8:01:32 (02:42:c0:a8:01:32), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.50, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 29735, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     84 18.880240      192.168.1.1           192.168.1.50          DNS      104    Standard query response 0x5f99 A api.mojang.com A 104.30.61.64
+
+Frame 84: Packet, 104 bytes on wire (832 bits), 104 bytes captured (832 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:32 (02:42:c0:a8:01:32)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.50
+User Datagram Protocol, Src Port: 53, Dst Port: 29735
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     89 20.369622      192.168.1.10          192.168.1.1           DNS      80     Standard query 0x3ae9 A mc-textures.evil.net
+
+Frame 89: Packet, 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Ethernet II, Src: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.10, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 39588, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     90 20.380128      192.168.1.1           192.168.1.10          DNS      116    Standard query response 0x3ae9 A mc-textures.evil.net A 10.13.37.200
+
+Frame 90: Packet, 116 bytes on wire (928 bits), 116 bytes captured (928 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:0a (02:42:c0:a8:01:0a)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.10
+User Datagram Protocol, Src Port: 53, Dst Port: 39588
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    117 22.894709      192.168.1.50          192.168.1.1           DNS      70     Standard query 0x0cf4 A mojang.com
+
+Frame 117: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits)
+Ethernet II, Src: 02:42:c0:a8:01:32 (02:42:c0:a8:01:32), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.50, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 43762, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    118 22.918548      192.168.1.1           192.168.1.50          DNS      96     Standard query response 0x0cf4 A mojang.com A 104.16.47.238
+
+Frame 118: Packet, 96 bytes on wire (768 bits), 96 bytes captured (768 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:32 (02:42:c0:a8:01:32)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.50
+User Datagram Protocol, Src Port: 53, Dst Port: 43762
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    119 23.265623      192.168.1.51          192.168.1.1           DNS      82     Standard query 0x7c53 A textures.minecraft.net
+
+Frame 119: Packet, 82 bytes on wire (656 bits), 82 bytes captured (656 bits)
+Ethernet II, Src: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.51, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 32570, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    120 23.272089      192.168.1.1           192.168.1.51          DNS      120    Standard query response 0x7c53 A textures.minecraft.net A 104.22.205.232
+
+Frame 120: Packet, 120 bytes on wire (960 bits), 120 bytes captured (960 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:33 (02:42:c0:a8:01:33)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.51
+User Datagram Protocol, Src Port: 53, Dst Port: 32570
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    143 25.942837      192.168.1.50          192.168.1.1           DNS      84     Standard query 0x6b53 A sessionserver.mojang.com
+
+Frame 143: Packet, 84 bytes on wire (672 bits), 84 bytes captured (672 bits)
+Ethernet II, Src: 02:42:c0:a8:01:32 (02:42:c0:a8:01:32), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.50, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 44105, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    144 25.964580      192.168.1.1           192.168.1.50          DNS      124    Standard query response 0x6b53 A sessionserver.mojang.com A 104.26.133.53
+
+Frame 144: Packet, 124 bytes on wire (992 bits), 124 bytes captured (992 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:32 (02:42:c0:a8:01:32)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.50
+User Datagram Protocol, Src Port: 53, Dst Port: 44105
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    145 26.342837      192.168.1.52          192.168.1.1           DNS      73     Standard query 0x506f A minecraft.net
+
+Frame 145: Packet, 73 bytes on wire (584 bits), 73 bytes captured (584 bits)
+Ethernet II, Src: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34), Dst: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01)
+Internet Protocol Version 4, Src: 192.168.1.52, Dst: 192.168.1.1
+User Datagram Protocol, Src Port: 16666, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    146 26.364629      192.168.1.1           192.168.1.52          DNS      102    Standard query response 0x506f A minecraft.net A 104.24.202.34
+
+Frame 146: Packet, 102 bytes on wire (816 bits), 102 bytes captured (816 bits)
+Ethernet II, Src: 02:42:c0:a8:01:01 (02:42:c0:a8:01:01), Dst: 02:42:c0:a8:01:34 (02:42:c0:a8:01:34)
+Internet Protocol Version 4, Src: 192.168.1.1, Dst: 192.168.1.52
+User Datagram Protocol, Src Port: 53, Dst Port: 16666
+Domain Name System (response)
