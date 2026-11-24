@@ -142,9 +142,12 @@
 #     print('hello', d)
 
 # Переводы в системы счисления
-d = 12381
-print(bin(d)[2:]) # в 2-ую систему
-print(oct(d)[2:]) # 8ую
-print(hex(d)[2:]) # 16ую
-print(int('305d', 16))
-print(int('30135', 8))
+# d = 12381
+# print(bin(d)[2:]) # в 2-ую систему
+# print(oct(d)[2:]) # 8ую
+# print(hex(d)[2:]) # 16ую
+# print(int('305d', 16))
+# print(int('30135', 8))
+s = 'abracadabra'
+s = set(s)
+print(s[2])
