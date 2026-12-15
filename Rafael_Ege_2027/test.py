@@ -166,9 +166,11 @@
 # x = [2, 10, 2, 1, 1, 3, -7] # < 3
 # print(sum([d for d in x if d < 3])) # шаблон ГС
 
-x = []
-for d in range(1, 101):
-    if d % 2 == 0:
-        x.append(d)
-x = [d for d in range(1, 101) if d % 2 == 0]
-print(x)
+# x = []
+# for d in range(1, 101):
+#     if d % 2 == 0:
+#         x.append(d)
+# x = [d for d in range(1, 101) if d % 2 == 0]
+# print(x)
+for x in range(10, 1, -1):
+    print(x)
