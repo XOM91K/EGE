@@ -1,0 +1,1 @@
+RECIPE_FRAGMENT_GAMMA = "dnNvc2h7czNjcjN0"
